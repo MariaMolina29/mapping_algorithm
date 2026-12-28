@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Archivos de secuenciación
+*.fastq
+*.fq
+*.fasta
+*.fa
+*.fastq.gz
+*.fq.gz
+*.fasta.gz
+
+# Archivos de alineamiento
+*.sam
+*.bam
+*.maf
+
+# Archivos temporales
+.ipynb_checkpoints/
